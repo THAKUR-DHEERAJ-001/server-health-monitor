@@ -125,3 +125,10 @@ This project demonstrates practical experience with:
 ## 11. Limitations
 
 This is a learning project and a basic single-run health checker. It does not provide continuous monitoring, historical metrics storage, alert delivery, or a centralized dashboard.
+
+## Future Improvements
+
+- Add AWS integration
+- Add Docker support
+- Implement continuous monitoring
+- 
