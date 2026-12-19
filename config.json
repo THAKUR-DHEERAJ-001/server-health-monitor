@@ -1,0 +1,18 @@
+{
+    "thresholds": {
+        "cpu": 80,
+        "memory": 85,
+        "disk": 80
+    },
+    "monitoring": {
+        "disk_path": "/",
+        "cpu_interval": 1
+    },
+    "logging": {
+        "log_file": "logs/health_monitor.log",
+        "level": "INFO"
+    },
+    "reports": {
+        "report_file": "reports/health_report.txt"
+    }
+}

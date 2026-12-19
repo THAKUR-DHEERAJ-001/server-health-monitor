@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Logs
+*.log
+logs/
+
+# Generated reports
+reports/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
