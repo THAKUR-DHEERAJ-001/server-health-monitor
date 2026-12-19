@@ -131,4 +131,3 @@ This is a learning project and a basic single-run health checker. It does not pr
 - Add AWS integration
 - Add Docker support
 - Implement continuous monitoring
-- 
